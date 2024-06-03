@@ -22,4 +22,4 @@ Status Code 3 is Unknown.
 
 ## `status_code: 4`
 
-When an invalid `text_speaker` is passed, you will receive this status code. Make sure to grab the right one from [the Wiki](https://github.com/oscie57/tiktok-voice/wiki/Voice-Codes).
+When an invalid `text_speaker` is passed, you will receive this status code. Make sure to grab the right one from [the Wiki](https://github.com/ngoquoctoandev/tiktok-voice/wiki/Voice-Codes).
