@@ -24,7 +24,7 @@ These are what make the voices come to life.
 
 ### Text Speaker
 
-This is where the voice name goes, to see a list, visit [the Wiki](https://github.com/oscie57/tiktok-voice/wiki/Voice-Codes)
+This is where the voice name goes, to see a list, visit [the Wiki](https://github.com/ngoquoctoandev/tiktok-voice/wiki/Voice-Codes)
 
 ### Req Text
 
