@@ -1,4 +1,4 @@
-If you are aware of any codes that are not on this list, please add them to https://github.com/oscie57/tiktok-voice/issues/1
+If you are aware of any codes that are not on this list, please add them to https://github.com/ngoquoctoandev/tiktok-voice/issues/1
 
 # TikTok Voice Codes
 
